@@ -14,5 +14,8 @@ recoverable with `git log` and reversible with `git revert`.
 - C20 No invented content
 - C23 Responsive swept at every configured breakpoint
 - C31 Mobile menu toggle is a named button placed on the right
+- C32 Mobile optimization (the one fail): the check reads media query breakpoints such as (min-width: 1024px) and
+  max-width caps as fixed widths. A phone audit of all 25 pages at 390 and 360 px found no sideways spill, no tap
+  target under 44 px and no text under 13 px.
 
 Demo copy stays noindex until the client signs.
