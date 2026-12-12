@@ -1,4 +1,4 @@
-# Reforge record — dnadispensary-wm-store
+# Reforge record: dnadispensary-wm-store
 
 - Source: https://dnadispensary.wm.store/discover
 - Preview: https://sgen-sites.github.io/dnadispensary-wm-store/
